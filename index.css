@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfaf6;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-bottom: 2px solid #fce4ec;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #222;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Imagen de inicio reducida */
+.hero-gallery {
+    width: 100%;
+    height: 50vh; /* Altura reducida */
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background: rgba(255,255,255,0.85);
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+/* Grilla de productos */
+.content-section {
+    padding: 40px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas más estrechas */
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.card.selected {
+    border-color: #eab8b8;
+    background-color: #fff9f9;
+}
+
+/* IMÁGENES MÁS PEQUEÑAS */
+.card img {
+    width: 100%;
+    height: 180px; /* Altura reducida */
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-info h3 { font-size: 1rem; }
+
+.price {
+    font-size: 1.2rem;
+    color: #d48a8a;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.card-info p { font-size: 0.85rem; color: #666; }
+
+/* Contacto y Link de Mapa */
+footer {
+    background-color: #fce4ec;
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.contact-box {
+    background: #fff;
+    display: inline-block;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-box p { margin: 10px 0; }
+
+.contact-box a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-box a:hover {
+    color: #eab8b8;
+}
+
+.map-link {
+    color: #d48a8a !important;
+    text-decoration: underline !important;
+    font-weight: 600;
+}
+
+.copyright { margin-top: 20px; font-size: 0.75rem; color: #999; }
